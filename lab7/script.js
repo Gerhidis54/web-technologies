@@ -1,5 +1,7 @@
 async function loadDishes() {
-  const response = await fetch("http://127.0.0.1:5000/api/dishes");
+  const response = await fetch(
+    "https://food-construct-api.onrender.com/api/dishes",
+  );
   const data = await response.json();
   return data;
 }
