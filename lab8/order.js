@@ -1,5 +1,7 @@
 async function loadDishes() {
-  const response = await fetch("http://127.0.0.1:5000/labs/api/dishes");
+  const response = await fetch(
+    "https://food-construct-lab8-api.onrender.com/labs/api/dishes",
+  );
   const data = await response.json();
   return data;
 }
@@ -140,7 +142,7 @@ async function init() {
 
     try {
       const response = await fetch(
-        `http://127.0.0.1:5000/labs/api/orders?api_key=${encodeURIComponent(apiKey)}`,
+        `https://food-construct-lab8-api.onrender.com/labs/api/orders?api_key=${encodeURIComponent(apiKey)}`,
         {
           method: "POST",
           headers: {
