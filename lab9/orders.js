@@ -1,4 +1,4 @@
-const API_URL = "http://127.0.0.1:5001/labs/api";
+const API_URL = "https://food-construct-lab9-api.onrender.com/labs/api";
 
 const apiKey = prompt("Введите API Key");
 
