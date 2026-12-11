@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "keyword": "cream_soup_pumpkin",
+    "name": "Крем-суп из тыквы",
+    "price": 270,
+    "category": "soup",
+    "count": "300 г",
+    "image": "images/soup1.png",
+    "kind": "veg"
+  },
+  {
+    "id": 2,
+    "keyword": "tom_yam",
+    "name": "Том Ям с креветками",
+    "price": 270,
+    "category": "soup",
+    "count": "350 г",
+    "image": "images/soup2.png",
+    "kind": "fish"
+  },
+  {
+    "id": 3,
+    "keyword": "soup_with_chicken",
+    "name": "Куриный суп с лапшой",
+    "price": 250,
+    "category": "soup",
+    "count": "350 г",
+    "image": "images/soup3.png",
+    "kind": "meat"
+  },
+  {
+    "id": 4,
+    "keyword": "salmon_fish_soup",
+    "name": "Уха из лосося",
+    "price": 350,
+    "category": "soup",
+    "count": "350 г",
+    "image": "images/soup4.png",
+    "kind": "fish"
+  },
+  {
+    "id": 5,
+    "keyword": "borsch",
+    "name": "Борщ со сметаной",
+    "price": 290,
+    "category": "soup",
+    "count": "350 г",
+    "image": "images/soup5.png",
+    "kind": "meat"
+  },
+  {
+    "id": 6,
+    "keyword": "cream_soup_mushroom",
+    "name": "Грибной крем-суп",
+    "price": 290,
+    "category": "soup",
+    "count": "350 г",
+    "image": "images/soup6.png",
+    "kind": "veg"
+  },
+  {
+    "id": 7,
+    "keyword": "pasta_carbonara",
+    "name": "Паста Карбонара",
+    "price": 420,
+    "category": "main",
+    "count": "350 г",
+    "image": "images/main1.png",
+    "kind": "meat"
+  },
+  {
+    "id": 8,
+    "keyword": "chicken_curry_rice",
+    "name": "Куриное карри с рисом",
+    "price": 390,
+    "category": "main",
+    "count": "400 г",
+    "image": "images/main2.png",
+    "kind": "meat"
+  },
+  {
+    "id": 9,
+    "keyword": "salmon_with_potato_puree",
+    "name": "Лосось с картофельным пюре",
+    "price": 500,
+    "category": "main",
+    "count": "400 г",
+    "image": "images/main3.png",
+    "kind": "fish"
+  },
+  {
+    "id": 10,
+    "keyword": "vegetable_pasta",
+    "name": "Паста с овощами",
+    "price": 350,
+    "category": "main",
+    "count": "350 г",
+    "image": "images/main4.png",
+    "kind": "veg"
+  },
+  {
+    "id": 11,
+    "keyword": "mushroom_risotto",
+    "name": "Ризотто с грибами",
+    "price": 390,
+    "category": "main",
+    "count": "350 г",
+    "image": "images/main5.png",
+    "kind": "veg"
+  },
+  {
+    "id": 12,
+    "keyword": "cod_with_vegetables",
+    "name": "Треска с овощами",
+    "price": 450,
+    "category": "main",
+    "count": "350 г",
+    "image": "images/main6.png",
+    "kind": "fish"
+  },
+  {
+    "id": 13,
+    "keyword": "homemade_lemonade",
+    "name": "Домашний лимонад",
+    "price": 180,
+    "category": "drink",
+    "count": "400 мл",
+    "image": "images/drink1.png",
+    "kind": "cold"
+  },
+  {
+    "id": 14,
+    "keyword": "sea_buckthorn_juice",
+    "name": "Облепиховый морс",
+    "price": 160,
+    "category": "drink",
+    "count": "400 мл",
+    "image": "images/drink2.png",
+    "kind": "cold"
+  },
+  {
+    "id": 15,
+    "keyword": "iced_tea_peach",
+    "name": "Айс-ти с персиком",
+    "price": 190,
+    "category": "drink",
+    "count": "400 мл",
+    "image": "images/drink3.png",
+    "kind": "cold"
+  },
+  {
+    "id": 16,
+    "keyword": "black_tea_lemon",
+    "name": "Черный чай с лимоном",
+    "price": 150,
+    "category": "drink",
+    "count": "300 мл",
+    "image": "images/drink4.png",
+    "kind": "hot"
+  },
+  {
+    "id": 17,
+    "keyword": "cappuccino",
+    "name": "Капучино",
+    "price": 190,
+    "category": "drink",
+    "count": "300 мл",
+    "image": "images/drink5.png",
+    "kind": "hot"
+  },
+  {
+    "id": 18,
+    "keyword": "hot_chocolate",
+    "name": "Какао с маршмеллоу",
+    "price": 210,
+    "category": "drink",
+    "count": "300 мл",
+    "image": "images/drink6.png",
+    "kind": "hot"
+  },
+  {
+    "id": 19,
+    "keyword": "greek_salad",
+    "name": "Греческий салат",
+    "price": 290,
+    "category": "starter",
+    "count": "250 г",
+    "image": "images/starter1.png",
+    "kind": "veg"
+  },
+  {
+    "id": 20,
+    "keyword": "tuna_salad",
+    "name": "Салат с тунцом",
+    "price": 350,
+    "category": "starter",
+    "count": "250 г",
+    "image": "images/starter2.png",
+    "kind": "fish"
+  },
+  {
+    "id": 21,
+    "keyword": "chicken_caesar",
+    "name": "Салат Цезарь с курицей",
+    "price": 370,
+    "category": "starter",
+    "count": "250 г",
+    "image": "images/starter3.png",
+    "kind": "meat"
+  },
+  {
+    "id": 22,
+    "keyword": "caprese",
+    "name": "Капрезе",
+    "price": 320,
+    "category": "starter",
+    "count": "200 г",
+    "image": "images/starter4.png",
+    "kind": "veg"
+  },
+  {
+    "id": 23,
+    "keyword": "vegetable_salad",
+    "name": "Овощной салат",
+    "price": 250,
+    "category": "starter",
+    "count": "250 г",
+    "image": "images/starter5.png",
+    "kind": "veg"
+  },
+  {
+    "id": 24,
+    "keyword": "tomato_bruschetta",
+    "name": "Брускетта с томатами",
+    "price": 270,
+    "category": "starter",
+    "count": "180 г",
+    "image": "images/starter6.png",
+    "kind": "veg"
+  },
+  {
+    "id": 25,
+    "keyword": "new_york_cheesecake",
+    "name": "Чизкейк Нью-Йорк",
+    "price": 290,
+    "category": "dessert",
+    "count": "150 г",
+    "image": "images/dessert1.png",
+    "kind": "medium"
+  },
+  {
+    "id": 26,
+    "keyword": "tiramisu",
+    "name": "Тирамису",
+    "price": 310,
+    "category": "dessert",
+    "count": "150 г",
+    "image": "images/dessert2.png",
+    "kind": "medium"
+  },
+  {
+    "id": 27,
+    "keyword": "macaron",
+    "name": "Макарон",
+    "price": 180,
+    "category": "dessert",
+    "count": "60 г",
+    "image": "images/dessert3.png",
+    "kind": "small"
+  },
+  {
+    "id": 28,
+    "keyword": "panna_cotta",
+    "name": "Панна-котта",
+    "price": 220,
+    "category": "dessert",
+    "count": "100 г",
+    "image": "images/dessert4.png",
+    "kind": "small"
+  },
+  {
+    "id": 29,
+    "keyword": "chocolate_truffle",
+    "name": "Шоколадный трюфель",
+    "price": 160,
+    "category": "dessert",
+    "count": "50 г",
+    "image": "images/dessert5.png",
+    "kind": "small"
+  },
+  {
+    "id": 30,
+    "keyword": "brownie_ice_cream",
+    "name": "Шоколадный брауни с мороженым",
+    "price": 390,
+    "category": "dessert",
+    "count": "250 г",
+    "image": "images/dessert6.png",
+    "kind": "large"
+  }
+]
